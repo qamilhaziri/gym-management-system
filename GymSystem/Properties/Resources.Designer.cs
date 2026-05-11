@@ -83,6 +83,16 @@ namespace GymSystem.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
+        internal static System.Drawing.Bitmap blue_home_gym_with_black_and_yellow_fitness_equipment {
+            get {
+                object obj = ResourceManager.GetObject("blue-home-gym-with-black-and-yellow-fitness-equipment", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
         internal static System.Drawing.Bitmap dumble_1156366359489nutkwp7w {
             get {
                 object obj = ResourceManager.GetObject("dumble-1156366359489nutkwp7w", resourceCulture);
