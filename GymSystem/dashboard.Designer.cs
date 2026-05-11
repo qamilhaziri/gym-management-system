@@ -73,7 +73,7 @@
             // 
             // button5
             // 
-            button5.Location = new Point(245, 464);
+            button5.Location = new Point(240, 458);
             button5.Name = "button5";
             button5.Size = new Size(159, 55);
             button5.TabIndex = 4;
