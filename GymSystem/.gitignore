@@ -1,1 +1,90 @@
-﻿
+﻿# Build results
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+
+# Visual Studio cache/options
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / ReSharper
+_ReSharper*/
+*.DotSettings.user
+
+# Publish folder
+publish/
+
+# NuGet
+*.nupkg
+packages/
+!packages/build/
+
+# Debug / Release
+Debug/
+Release/
+x64/
+x86/
+
+# Temporary files
+*.tmp
+*.temp
+
+# OS files
+Thumbs.db
+Desktop.ini
+
+# Visual Studio Code
+.vscode/
+
+# JetBrains Rider
+.idea/
+
+# Generated files
+*.cache
+*.dbmdl
+*.pdb
+*.ilk
+*.obj
+*.idb
+
+# Logs
+*.log
+
+# Test results
+TestResults/
+
+# SQL Server files
+*.mdf
+*.ldf
+
+# Windows app packaging
+AppPackages/
+BundleArtifacts/
+
+# ClickOnce
+publish/
+
+# Resharper
+*.resharper
+*.DotSettings.user
+
+# Azure
+.csx/
+ecf/
+rcf/
+
+# Backup files
+Backup*/
+*.bak
+
+# Installer outputs
+*.msi
+*.exe
+
+# Secrets / config lokale
+appsettings.Development.json
+secrets.json
+.env
