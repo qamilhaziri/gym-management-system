@@ -36,7 +36,6 @@
             label6 = new Label();
             label7 = new Label();
             button1 = new Button();
-            label8 = new Label();
             label9 = new Label();
             textBox1 = new TextBox();
             textBox2 = new TextBox();
@@ -44,7 +43,6 @@
             textBox4 = new TextBox();
             dateTimePicker1 = new DateTimePicker();
             dateTimePicker2 = new DateTimePicker();
-            dateTimePicker3 = new DateTimePicker();
             radioButton1 = new RadioButton();
             radioButton2 = new RadioButton();
             panel1 = new Panel();
@@ -92,7 +90,6 @@
             label4.Size = new Size(150, 32);
             label4.TabIndex = 3;
             label4.Text = "Date of Birth";
-            label4.Click += this.label4_Click;
             // 
             // label5
             // 
@@ -133,21 +130,11 @@
             button1.Text = "Save";
             button1.UseVisualStyleBackColor = true;
             // 
-            // label8
-            // 
-            label8.AutoSize = true;
-            label8.Font = new Font("Segoe UI", 14F);
-            label8.Location = new Point(82, 482);
-            label8.Name = "label8";
-            label8.Size = new Size(149, 32);
-            label8.TabIndex = 8;
-            label8.Text = "Membership";
-            // 
             // label9
             // 
             label9.AutoSize = true;
             label9.Font = new Font("Segoe UI", 14F);
-            label9.Location = new Point(133, 533);
+            label9.Location = new Point(132, 488);
             label9.Name = "label9";
             label9.Size = new Size(98, 32);
             label9.TabIndex = 9;
@@ -183,7 +170,7 @@
             // textBox4
             // 
             textBox4.Font = new Font("Segoe UI", 11F);
-            textBox4.Location = new Point(283, 538);
+            textBox4.Location = new Point(282, 493);
             textBox4.Name = "textBox4";
             textBox4.PlaceholderText = "Type member address...";
             textBox4.Size = new Size(298, 32);
@@ -202,13 +189,6 @@
             dateTimePicker2.Name = "dateTimePicker2";
             dateTimePicker2.Size = new Size(250, 27);
             dateTimePicker2.TabIndex = 15;
-            // 
-            // dateTimePicker3
-            // 
-            dateTimePicker3.Location = new Point(283, 482);
-            dateTimePicker3.Name = "dateTimePicker3";
-            dateTimePicker3.Size = new Size(250, 27);
-            dateTimePicker3.TabIndex = 16;
             // 
             // radioButton1
             // 
@@ -250,7 +230,6 @@
             Controls.Add(panel1);
             Controls.Add(radioButton2);
             Controls.Add(radioButton1);
-            Controls.Add(dateTimePicker3);
             Controls.Add(dateTimePicker2);
             Controls.Add(dateTimePicker1);
             Controls.Add(textBox4);
@@ -258,7 +237,6 @@
             Controls.Add(textBox2);
             Controls.Add(textBox1);
             Controls.Add(label9);
-            Controls.Add(label8);
             Controls.Add(button1);
             Controls.Add(label7);
             Controls.Add(label6);
@@ -269,7 +247,6 @@
             Controls.Add(label1);
             Name = "newMember";
             Text = "New Member";
-            Load += this.newMember_Load;
             ResumeLayout(false);
             PerformLayout();
         }
@@ -284,7 +261,6 @@
         private Label label6;
         private Label label7;
         private Button button1;
-        private Label label8;
         private Label label9;
         private TextBox textBox1;
         private TextBox textBox2;
@@ -292,7 +268,6 @@
         private TextBox textBox4;
         private DateTimePicker dateTimePicker1;
         private DateTimePicker dateTimePicker2;
-        private DateTimePicker dateTimePicker3;
         private RadioButton radioButton1;
         private RadioButton radioButton2;
         private Panel panel1;

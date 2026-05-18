@@ -30,11 +30,12 @@
         {
             label1 = new Label();
             panel1 = new Panel();
-            label2 = new Label();
-            textBox1 = new TextBox();
-            button1 = new Button();
-            dataGridView1 = new DataGridView();
             button2 = new Button();
+            button1 = new Button();
+            textBox1 = new TextBox();
+            label2 = new Label();
+            dataGridView1 = new DataGridView();
+            button3 = new Button();
             panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
             SuspendLayout();
@@ -55,6 +56,7 @@
             // panel1
             // 
             panel1.BackColor = Color.CadetBlue;
+            panel1.Controls.Add(button3);
             panel1.Controls.Add(button2);
             panel1.Controls.Add(button1);
             panel1.Controls.Add(textBox1);
@@ -63,6 +65,33 @@
             panel1.Name = "panel1";
             panel1.Size = new Size(678, 231);
             panel1.TabIndex = 1;
+            // 
+            // button2
+            // 
+            button2.Location = new Point(438, 154);
+            button2.Name = "button2";
+            button2.Size = new Size(130, 48);
+            button2.TabIndex = 3;
+            button2.Text = "Edit";
+            button2.UseVisualStyleBackColor = true;
+            // 
+            // button1
+            // 
+            button1.Location = new Point(276, 154);
+            button1.Name = "button1";
+            button1.Size = new Size(130, 48);
+            button1.TabIndex = 2;
+            button1.Text = "Search";
+            button1.UseVisualStyleBackColor = true;
+            // 
+            // textBox1
+            // 
+            textBox1.Font = new Font("Segoe UI", 12F);
+            textBox1.Location = new Point(227, 79);
+            textBox1.Name = "textBox1";
+            textBox1.PlaceholderText = "Enter member name here...";
+            textBox1.Size = new Size(274, 34);
+            textBox1.TabIndex = 1;
             // 
             // label2
             // 
@@ -75,24 +104,6 @@
             label2.TabIndex = 0;
             label2.Text = "Name";
             // 
-            // textBox1
-            // 
-            textBox1.Font = new Font("Segoe UI", 12F);
-            textBox1.Location = new Point(227, 79);
-            textBox1.Name = "textBox1";
-            textBox1.PlaceholderText = "Enter member name here...";
-            textBox1.Size = new Size(274, 34);
-            textBox1.TabIndex = 1;
-            // 
-            // button1
-            // 
-            button1.Location = new Point(276, 154);
-            button1.Name = "button1";
-            button1.Size = new Size(130, 48);
-            button1.TabIndex = 2;
-            button1.Text = "Search";
-            button1.UseVisualStyleBackColor = true;
-            // 
             // dataGridView1
             // 
             dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
@@ -102,14 +113,14 @@
             dataGridView1.Size = new Size(995, 262);
             dataGridView1.TabIndex = 2;
             // 
-            // button2
+            // button3
             // 
-            button2.Location = new Point(438, 154);
-            button2.Name = "button2";
-            button2.Size = new Size(130, 48);
-            button2.TabIndex = 3;
-            button2.Text = "Edit";
-            button2.UseVisualStyleBackColor = true;
+            button3.Location = new Point(115, 154);
+            button3.Name = "button3";
+            button3.Size = new Size(130, 48);
+            button3.TabIndex = 4;
+            button3.Text = "New membership";
+            button3.UseVisualStyleBackColor = true;
             // 
             // searchMember
             // 
@@ -137,5 +148,6 @@
         private Label label2;
         private DataGridView dataGridView1;
         private Button button2;
+        private Button button3;
     }
 }

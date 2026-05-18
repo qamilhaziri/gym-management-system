@@ -31,7 +31,6 @@
             panel1 = new Panel();
             radioButton2 = new RadioButton();
             radioButton1 = new RadioButton();
-            dateTimePicker3 = new DateTimePicker();
             dateTimePicker2 = new DateTimePicker();
             dateTimePicker1 = new DateTimePicker();
             textBox4 = new TextBox();
@@ -39,7 +38,6 @@
             textBox2 = new TextBox();
             textBox1 = new TextBox();
             label9 = new Label();
-            label8 = new Label();
             button1 = new Button();
             label7 = new Label();
             label6 = new Label();
@@ -82,13 +80,6 @@
             radioButton1.Text = "F";
             radioButton1.UseVisualStyleBackColor = true;
             // 
-            // dateTimePicker3
-            // 
-            dateTimePicker3.Location = new Point(312, 483);
-            dateTimePicker3.Name = "dateTimePicker3";
-            dateTimePicker3.Size = new Size(250, 27);
-            dateTimePicker3.TabIndex = 36;
-            // 
             // dateTimePicker2
             // 
             dateTimePicker2.Location = new Point(312, 426);
@@ -106,7 +97,7 @@
             // textBox4
             // 
             textBox4.Font = new Font("Segoe UI", 11F);
-            textBox4.Location = new Point(312, 539);
+            textBox4.Location = new Point(311, 494);
             textBox4.Name = "textBox4";
             textBox4.PlaceholderText = "Type member address...";
             textBox4.Size = new Size(298, 32);
@@ -143,21 +134,11 @@
             // 
             label9.AutoSize = true;
             label9.Font = new Font("Segoe UI", 14F);
-            label9.Location = new Point(162, 534);
+            label9.Location = new Point(161, 489);
             label9.Name = "label9";
             label9.Size = new Size(98, 32);
             label9.TabIndex = 29;
             label9.Text = "Address";
-            // 
-            // label8
-            // 
-            label8.AutoSize = true;
-            label8.Font = new Font("Segoe UI", 14F);
-            label8.Location = new Point(111, 483);
-            label8.Name = "label8";
-            label8.Size = new Size(149, 32);
-            label8.TabIndex = 28;
-            label8.Text = "Membership";
             // 
             // button1
             // 
@@ -249,7 +230,6 @@
             Controls.Add(panel1);
             Controls.Add(radioButton2);
             Controls.Add(radioButton1);
-            Controls.Add(dateTimePicker3);
             Controls.Add(dateTimePicker2);
             Controls.Add(dateTimePicker1);
             Controls.Add(textBox4);
@@ -257,7 +237,6 @@
             Controls.Add(textBox2);
             Controls.Add(textBox1);
             Controls.Add(label9);
-            Controls.Add(label8);
             Controls.Add(button1);
             Controls.Add(label7);
             Controls.Add(label6);
@@ -277,7 +256,6 @@
         private Panel panel1;
         private RadioButton radioButton2;
         private RadioButton radioButton1;
-        private DateTimePicker dateTimePicker3;
         private DateTimePicker dateTimePicker2;
         private DateTimePicker dateTimePicker1;
         private TextBox textBox4;
@@ -285,7 +263,6 @@
         private TextBox textBox2;
         private TextBox textBox1;
         private Label label9;
-        private Label label8;
         private Button button1;
         private Label label7;
         private Label label6;

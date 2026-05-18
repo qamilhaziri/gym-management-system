@@ -33,13 +33,15 @@
             textBox5 = new TextBox();
             dataGridView1 = new DataGridView();
             groupBox1 = new GroupBox();
+            label3 = new Label();
+            dateTimePicker1 = new DateTimePicker();
             button2 = new Button();
             textBox4 = new TextBox();
             textBox1 = new TextBox();
             label2 = new Label();
             label1 = new Label();
-            dateTimePicker1 = new DateTimePicker();
-            label3 = new Label();
+            label4 = new Label();
+            dateTimePicker2 = new DateTimePicker();
             panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
             groupBox1.SuspendLayout();
@@ -50,7 +52,7 @@
             panel1.BackColor = Color.CadetBlue;
             panel1.Controls.Add(button4);
             panel1.Controls.Add(textBox5);
-            panel1.Location = new Point(693, 350);
+            panel1.Location = new Point(693, 405);
             panel1.Name = "panel1";
             panel1.Size = new Size(358, 85);
             panel1.TabIndex = 7;
@@ -75,7 +77,7 @@
             // dataGridView1
             // 
             dataGridView1.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.AutoSize;
-            dataGridView1.Location = new Point(136, 451);
+            dataGridView1.Location = new Point(136, 506);
             dataGridView1.Name = "dataGridView1";
             dataGridView1.RowHeadersWidth = 51;
             dataGridView1.Size = new Size(915, 239);
@@ -84,6 +86,8 @@
             // groupBox1
             // 
             groupBox1.BackColor = Color.CadetBlue;
+            groupBox1.Controls.Add(label4);
+            groupBox1.Controls.Add(dateTimePicker2);
             groupBox1.Controls.Add(label3);
             groupBox1.Controls.Add(dateTimePicker1);
             groupBox1.Controls.Add(button2);
@@ -95,10 +99,26 @@
             groupBox1.ForeColor = SystemColors.HighlightText;
             groupBox1.Location = new Point(136, 19);
             groupBox1.Name = "groupBox1";
-            groupBox1.Size = new Size(915, 316);
+            groupBox1.Size = new Size(915, 380);
             groupBox1.TabIndex = 5;
             groupBox1.TabStop = false;
             groupBox1.Text = "Suspend Member";
+            // 
+            // label3
+            // 
+            label3.AutoSize = true;
+            label3.Location = new Point(22, 256);
+            label3.Name = "label3";
+            label3.Size = new Size(128, 25);
+            label3.TabIndex = 11;
+            label3.Text = "Suspend Date";
+            // 
+            // dateTimePicker1
+            // 
+            dateTimePicker1.Location = new Point(233, 250);
+            dateTimePicker1.Name = "dateTimePicker1";
+            dateTimePicker1.Size = new Size(289, 32);
+            dateTimePicker1.TabIndex = 10;
             // 
             // button2
             // 
@@ -149,27 +169,27 @@
             label1.TabIndex = 0;
             label1.Text = "Member Id";
             // 
-            // dateTimePicker1
+            // label4
             // 
-            dateTimePicker1.Location = new Point(233, 250);
-            dateTimePicker1.Name = "dateTimePicker1";
-            dateTimePicker1.Size = new Size(289, 32);
-            dateTimePicker1.TabIndex = 10;
+            label4.AutoSize = true;
+            label4.Location = new Point(22, 312);
+            label4.Name = "label4";
+            label4.Size = new Size(201, 25);
+            label4.TabIndex = 13;
+            label4.Text = "Presumed Termination";
             // 
-            // label3
+            // dateTimePicker2
             // 
-            label3.AutoSize = true;
-            label3.Location = new Point(22, 256);
-            label3.Name = "label3";
-            label3.Size = new Size(128, 25);
-            label3.TabIndex = 11;
-            label3.Text = "Suspend Date";
+            dateTimePicker2.Location = new Point(233, 306);
+            dateTimePicker2.Name = "dateTimePicker2";
+            dateTimePicker2.Size = new Size(289, 32);
+            dateTimePicker2.TabIndex = 12;
             // 
             // suspendMember
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1234, 702);
+            ClientSize = new Size(1234, 757);
             Controls.Add(panel1);
             Controls.Add(dataGridView1);
             Controls.Add(groupBox1);
@@ -197,5 +217,7 @@
         private TextBox textBox1;
         private Label label2;
         private Label label1;
+        private Label label4;
+        private DateTimePicker dateTimePicker2;
     }
 }
