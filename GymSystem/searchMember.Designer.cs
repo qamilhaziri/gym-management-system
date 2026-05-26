@@ -30,12 +30,12 @@
         {
             label1 = new Label();
             panel1 = new Panel();
+            button3 = new Button();
             button2 = new Button();
-            button1 = new Button();
-            textBox1 = new TextBox();
+            searchBtn = new Button();
+            name = new TextBox();
             label2 = new Label();
             dataGridView1 = new DataGridView();
-            button3 = new Button();
             panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
             SuspendLayout();
@@ -58,13 +58,23 @@
             panel1.BackColor = Color.CadetBlue;
             panel1.Controls.Add(button3);
             panel1.Controls.Add(button2);
-            panel1.Controls.Add(button1);
-            panel1.Controls.Add(textBox1);
+            panel1.Controls.Add(searchBtn);
+            panel1.Controls.Add(name);
             panel1.Controls.Add(label2);
             panel1.Location = new Point(205, 112);
             panel1.Name = "panel1";
             panel1.Size = new Size(678, 231);
             panel1.TabIndex = 1;
+            // 
+            // button3
+            // 
+            button3.Location = new Point(115, 154);
+            button3.Name = "button3";
+            button3.Size = new Size(130, 48);
+            button3.TabIndex = 4;
+            button3.Text = "New membership";
+            button3.UseVisualStyleBackColor = true;
+            button3.Click += button3_Click;
             // 
             // button2
             // 
@@ -74,24 +84,26 @@
             button2.TabIndex = 3;
             button2.Text = "Edit";
             button2.UseVisualStyleBackColor = true;
+            button2.Click += button2_Click;
             // 
-            // button1
+            // searchBtn
             // 
-            button1.Location = new Point(276, 154);
-            button1.Name = "button1";
-            button1.Size = new Size(130, 48);
-            button1.TabIndex = 2;
-            button1.Text = "Search";
-            button1.UseVisualStyleBackColor = true;
+            searchBtn.Location = new Point(276, 154);
+            searchBtn.Name = "searchBtn";
+            searchBtn.Size = new Size(130, 48);
+            searchBtn.TabIndex = 2;
+            searchBtn.Text = "Search";
+            searchBtn.UseVisualStyleBackColor = true;
+            searchBtn.Click += searchBtn_Click;
             // 
-            // textBox1
+            // name
             // 
-            textBox1.Font = new Font("Segoe UI", 12F);
-            textBox1.Location = new Point(227, 79);
-            textBox1.Name = "textBox1";
-            textBox1.PlaceholderText = "Enter member name here...";
-            textBox1.Size = new Size(274, 34);
-            textBox1.TabIndex = 1;
+            name.Font = new Font("Segoe UI", 12F);
+            name.Location = new Point(227, 79);
+            name.Name = "name";
+            name.PlaceholderText = "Enter member name here...";
+            name.Size = new Size(274, 34);
+            name.TabIndex = 1;
             // 
             // label2
             // 
@@ -113,15 +125,6 @@
             dataGridView1.Size = new Size(995, 262);
             dataGridView1.TabIndex = 2;
             // 
-            // button3
-            // 
-            button3.Location = new Point(115, 154);
-            button3.Name = "button3";
-            button3.Size = new Size(130, 48);
-            button3.TabIndex = 4;
-            button3.Text = "New membership";
-            button3.UseVisualStyleBackColor = true;
-            // 
             // searchMember
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
@@ -132,6 +135,7 @@
             Controls.Add(label1);
             Name = "searchMember";
             Text = "searchMember";
+            Load += searchMember_Load;
             panel1.ResumeLayout(false);
             panel1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
@@ -143,8 +147,8 @@
 
         private Label label1;
         private Panel panel1;
-        private Button button1;
-        private TextBox textBox1;
+        private Button searchBtn;
+        private TextBox name;
         private Label label2;
         private DataGridView dataGridView1;
         private Button button2;

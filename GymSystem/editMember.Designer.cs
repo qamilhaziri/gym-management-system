@@ -29,16 +29,16 @@
         private void InitializeComponent()
         {
             panel1 = new Panel();
-            radioButton2 = new RadioButton();
-            radioButton1 = new RadioButton();
-            dateTimePicker2 = new DateTimePicker();
-            dateTimePicker1 = new DateTimePicker();
-            textBox4 = new TextBox();
-            textBox3 = new TextBox();
-            textBox2 = new TextBox();
-            textBox1 = new TextBox();
+            M = new RadioButton();
+            F = new RadioButton();
+            joinDateP = new DateTimePicker();
+            dateOfBirthP = new DateTimePicker();
+            addressTb = new TextBox();
+            nameTb = new TextBox();
+            lastNameTb = new TextBox();
+            phoneNumberTb = new TextBox();
             label9 = new Label();
-            button1 = new Button();
+            editBtn = new Button();
             label7 = new Label();
             label6 = new Label();
             label5 = new Label();
@@ -56,79 +56,79 @@
             panel1.Size = new Size(176, 754);
             panel1.TabIndex = 39;
             // 
-            // radioButton2
+            // M
             // 
-            radioButton2.AutoSize = true;
-            radioButton2.Font = new Font("Segoe UI", 11F);
-            radioButton2.Location = new Point(312, 323);
-            radioButton2.Name = "radioButton2";
-            radioButton2.Size = new Size(50, 29);
-            radioButton2.TabIndex = 38;
-            radioButton2.TabStop = true;
-            radioButton2.Text = "M";
-            radioButton2.UseVisualStyleBackColor = true;
+            M.AutoSize = true;
+            M.Font = new Font("Segoe UI", 11F);
+            M.Location = new Point(312, 323);
+            M.Name = "M";
+            M.Size = new Size(50, 29);
+            M.TabIndex = 38;
+            M.TabStop = true;
+            M.Text = "M";
+            M.UseVisualStyleBackColor = true;
             // 
-            // radioButton1
+            // F
             // 
-            radioButton1.AutoSize = true;
-            radioButton1.Font = new Font("Segoe UI", 11F);
-            radioButton1.Location = new Point(472, 323);
-            radioButton1.Name = "radioButton1";
-            radioButton1.Size = new Size(42, 29);
-            radioButton1.TabIndex = 37;
-            radioButton1.TabStop = true;
-            radioButton1.Text = "F";
-            radioButton1.UseVisualStyleBackColor = true;
+            F.AutoSize = true;
+            F.Font = new Font("Segoe UI", 11F);
+            F.Location = new Point(472, 323);
+            F.Name = "F";
+            F.Size = new Size(42, 29);
+            F.TabIndex = 37;
+            F.TabStop = true;
+            F.Text = "F";
+            F.UseVisualStyleBackColor = true;
             // 
-            // dateTimePicker2
+            // joinDateP
             // 
-            dateTimePicker2.Location = new Point(312, 426);
-            dateTimePicker2.Name = "dateTimePicker2";
-            dateTimePicker2.Size = new Size(250, 27);
-            dateTimePicker2.TabIndex = 35;
+            joinDateP.Location = new Point(312, 426);
+            joinDateP.Name = "joinDateP";
+            joinDateP.Size = new Size(250, 27);
+            joinDateP.TabIndex = 35;
             // 
-            // dateTimePicker1
+            // dateOfBirthP
             // 
-            dateTimePicker1.Location = new Point(311, 271);
-            dateTimePicker1.Name = "dateTimePicker1";
-            dateTimePicker1.Size = new Size(250, 27);
-            dateTimePicker1.TabIndex = 34;
+            dateOfBirthP.Location = new Point(311, 271);
+            dateOfBirthP.Name = "dateOfBirthP";
+            dateOfBirthP.Size = new Size(250, 27);
+            dateOfBirthP.TabIndex = 34;
             // 
-            // textBox4
+            // addressTb
             // 
-            textBox4.Font = new Font("Segoe UI", 11F);
-            textBox4.Location = new Point(311, 494);
-            textBox4.Name = "textBox4";
-            textBox4.PlaceholderText = "Type member address...";
-            textBox4.Size = new Size(298, 32);
-            textBox4.TabIndex = 33;
+            addressTb.Font = new Font("Segoe UI", 11F);
+            addressTb.Location = new Point(311, 494);
+            addressTb.Name = "addressTb";
+            addressTb.PlaceholderText = "Type member address...";
+            addressTb.Size = new Size(298, 32);
+            addressTb.TabIndex = 33;
             // 
-            // textBox3
+            // nameTb
             // 
-            textBox3.Font = new Font("Segoe UI", 11F);
-            textBox3.Location = new Point(312, 172);
-            textBox3.Name = "textBox3";
-            textBox3.PlaceholderText = "Type member name...";
-            textBox3.Size = new Size(298, 32);
-            textBox3.TabIndex = 32;
+            nameTb.Font = new Font("Segoe UI", 11F);
+            nameTb.Location = new Point(312, 172);
+            nameTb.Name = "nameTb";
+            nameTb.PlaceholderText = "Type member name...";
+            nameTb.Size = new Size(298, 32);
+            nameTb.TabIndex = 32;
             // 
-            // textBox2
+            // lastNameTb
             // 
-            textBox2.Font = new Font("Segoe UI", 11F);
-            textBox2.Location = new Point(312, 222);
-            textBox2.Name = "textBox2";
-            textBox2.PlaceholderText = "Type member last name...";
-            textBox2.Size = new Size(298, 32);
-            textBox2.TabIndex = 31;
+            lastNameTb.Font = new Font("Segoe UI", 11F);
+            lastNameTb.Location = new Point(312, 222);
+            lastNameTb.Name = "lastNameTb";
+            lastNameTb.PlaceholderText = "Type member last name...";
+            lastNameTb.Size = new Size(298, 32);
+            lastNameTb.TabIndex = 31;
             // 
-            // textBox1
+            // phoneNumberTb
             // 
-            textBox1.Font = new Font("Segoe UI", 11F);
-            textBox1.Location = new Point(311, 368);
-            textBox1.Name = "textBox1";
-            textBox1.PlaceholderText = "Type phone number...";
-            textBox1.Size = new Size(299, 32);
-            textBox1.TabIndex = 30;
+            phoneNumberTb.Font = new Font("Segoe UI", 11F);
+            phoneNumberTb.Location = new Point(311, 368);
+            phoneNumberTb.Name = "phoneNumberTb";
+            phoneNumberTb.PlaceholderText = "Type phone number...";
+            phoneNumberTb.Size = new Size(299, 32);
+            phoneNumberTb.TabIndex = 30;
             // 
             // label9
             // 
@@ -140,14 +140,15 @@
             label9.TabIndex = 29;
             label9.Text = "Address";
             // 
-            // button1
+            // editBtn
             // 
-            button1.Location = new Point(343, 625);
-            button1.Name = "button1";
-            button1.Size = new Size(122, 47);
-            button1.TabIndex = 27;
-            button1.Text = "Save";
-            button1.UseVisualStyleBackColor = true;
+            editBtn.Location = new Point(343, 625);
+            editBtn.Name = "editBtn";
+            editBtn.Size = new Size(122, 47);
+            editBtn.TabIndex = 27;
+            editBtn.Text = "Edit";
+            editBtn.UseVisualStyleBackColor = true;
+            editBtn.Click += editBtn_Click;
             // 
             // label7
             // 
@@ -228,16 +229,16 @@
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(829, 704);
             Controls.Add(panel1);
-            Controls.Add(radioButton2);
-            Controls.Add(radioButton1);
-            Controls.Add(dateTimePicker2);
-            Controls.Add(dateTimePicker1);
-            Controls.Add(textBox4);
-            Controls.Add(textBox3);
-            Controls.Add(textBox2);
-            Controls.Add(textBox1);
+            Controls.Add(M);
+            Controls.Add(F);
+            Controls.Add(joinDateP);
+            Controls.Add(dateOfBirthP);
+            Controls.Add(addressTb);
+            Controls.Add(nameTb);
+            Controls.Add(lastNameTb);
+            Controls.Add(phoneNumberTb);
             Controls.Add(label9);
-            Controls.Add(button1);
+            Controls.Add(editBtn);
             Controls.Add(label7);
             Controls.Add(label6);
             Controls.Add(label5);
@@ -254,16 +255,16 @@
         #endregion
 
         private Panel panel1;
-        private RadioButton radioButton2;
-        private RadioButton radioButton1;
-        private DateTimePicker dateTimePicker2;
-        private DateTimePicker dateTimePicker1;
-        private TextBox textBox4;
-        private TextBox textBox3;
-        private TextBox textBox2;
-        private TextBox textBox1;
+        private RadioButton M;
+        private RadioButton F;
+        private DateTimePicker joinDateP;
+        private DateTimePicker dateOfBirthP;
+        private TextBox addressTb;
+        private TextBox nameTb;
+        private TextBox lastNameTb;
+        private TextBox phoneNumberTb;
         private Label label9;
-        private Button button1;
+        private Button editBtn;
         private Label label7;
         private Label label6;
         private Label label5;

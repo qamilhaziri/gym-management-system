@@ -29,17 +29,17 @@
         private void InitializeComponent()
         {
             panel1 = new Panel();
-            dateTimePicker2 = new DateTimePicker();
-            dateTimePicker1 = new DateTimePicker();
-            button1 = new Button();
+            terminationDate = new DateTimePicker();
+            startDate = new DateTimePicker();
+            save = new Button();
             label7 = new Label();
             label4 = new Label();
             label1 = new Label();
             label2 = new Label();
-            textBox1 = new TextBox();
+            otherInfo = new TextBox();
             label3 = new Label();
-            numericUpDown1 = new NumericUpDown();
-            ((System.ComponentModel.ISupportInitialize)numericUpDown1).BeginInit();
+            cost = new NumericUpDown();
+            ((System.ComponentModel.ISupportInitialize)cost).BeginInit();
             SuspendLayout();
             // 
             // panel1
@@ -50,28 +50,29 @@
             panel1.Size = new Size(176, 754);
             panel1.TabIndex = 37;
             // 
-            // dateTimePicker2
+            // terminationDate
             // 
-            dateTimePicker2.Location = new Point(255, 329);
-            dateTimePicker2.Name = "dateTimePicker2";
-            dateTimePicker2.Size = new Size(250, 27);
-            dateTimePicker2.TabIndex = 34;
+            terminationDate.Location = new Point(255, 329);
+            terminationDate.Name = "terminationDate";
+            terminationDate.Size = new Size(250, 27);
+            terminationDate.TabIndex = 34;
             // 
-            // dateTimePicker1
+            // startDate
             // 
-            dateTimePicker1.Location = new Point(255, 264);
-            dateTimePicker1.Name = "dateTimePicker1";
-            dateTimePicker1.Size = new Size(250, 27);
-            dateTimePicker1.TabIndex = 33;
+            startDate.Location = new Point(255, 264);
+            startDate.Name = "startDate";
+            startDate.Size = new Size(250, 27);
+            startDate.TabIndex = 33;
             // 
-            // button1
+            // save
             // 
-            button1.Location = new Point(287, 618);
-            button1.Name = "button1";
-            button1.Size = new Size(122, 47);
-            button1.TabIndex = 27;
-            button1.Text = "Save";
-            button1.UseVisualStyleBackColor = true;
+            save.Location = new Point(287, 618);
+            save.Name = "save";
+            save.Size = new Size(122, 47);
+            save.TabIndex = 27;
+            save.Text = "Save";
+            save.UseVisualStyleBackColor = true;
+            save.Click += save_Click;
             // 
             // label7
             // 
@@ -116,13 +117,13 @@
             label2.TabIndex = 38;
             label2.Text = "Other info";
             // 
-            // textBox1
+            // otherInfo
             // 
-            textBox1.Location = new Point(255, 392);
-            textBox1.Multiline = true;
-            textBox1.Name = "textBox1";
-            textBox1.Size = new Size(250, 60);
-            textBox1.TabIndex = 39;
+            otherInfo.Location = new Point(255, 392);
+            otherInfo.Multiline = true;
+            otherInfo.Name = "otherInfo";
+            otherInfo.Size = new Size(250, 60);
+            otherInfo.TabIndex = 39;
             // 
             // label3
             // 
@@ -134,32 +135,32 @@
             label3.TabIndex = 40;
             label3.Text = "Cost";
             // 
-            // numericUpDown1
+            // cost
             // 
-            numericUpDown1.Location = new Point(259, 498);
-            numericUpDown1.Name = "numericUpDown1";
-            numericUpDown1.Size = new Size(150, 27);
-            numericUpDown1.TabIndex = 41;
+            cost.Location = new Point(259, 498);
+            cost.Name = "cost";
+            cost.Size = new Size(150, 27);
+            cost.TabIndex = 41;
             // 
             // membership
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 743);
-            Controls.Add(numericUpDown1);
+            Controls.Add(cost);
             Controls.Add(label3);
-            Controls.Add(textBox1);
+            Controls.Add(otherInfo);
             Controls.Add(label2);
             Controls.Add(panel1);
-            Controls.Add(dateTimePicker2);
-            Controls.Add(dateTimePicker1);
-            Controls.Add(button1);
+            Controls.Add(terminationDate);
+            Controls.Add(startDate);
+            Controls.Add(save);
             Controls.Add(label7);
             Controls.Add(label4);
             Controls.Add(label1);
             Name = "membership";
             Text = "membership";
-            ((System.ComponentModel.ISupportInitialize)numericUpDown1).EndInit();
+            ((System.ComponentModel.ISupportInitialize)cost).EndInit();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -167,15 +168,15 @@
         #endregion
 
         private Panel panel1;
-        private DateTimePicker dateTimePicker2;
-        private DateTimePicker dateTimePicker1;
-        private Button button1;
+        private DateTimePicker terminationDate;
+        private DateTimePicker startDate;
+        private Button save;
         private Label label7;
         private Label label4;
         private Label label1;
         private Label label2;
-        private TextBox textBox1;
+        private TextBox otherInfo;
         private Label label3;
-        private NumericUpDown numericUpDown1;
+        private NumericUpDown cost;
     }
 }

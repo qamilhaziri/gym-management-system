@@ -29,8 +29,8 @@
         private void InitializeComponent()
         {
             button1 = new Button();
-            textBox1 = new TextBox();
-            textBox2 = new TextBox();
+            emailTb = new TextBox();
+            pwTB = new TextBox();
             label1 = new Label();
             label2 = new Label();
             SuspendLayout();
@@ -43,24 +43,26 @@
             button1.TabIndex = 0;
             button1.Text = "Sign in";
             button1.UseVisualStyleBackColor = true;
+            button1.Click += button1_Click;
             // 
-            // textBox1
+            // emailTb
             // 
-            textBox1.Font = new Font("Segoe UI", 12F);
-            textBox1.Location = new Point(205, 173);
-            textBox1.Name = "textBox1";
-            textBox1.PlaceholderText = "Name";
-            textBox1.Size = new Size(293, 34);
-            textBox1.TabIndex = 1;
+            emailTb.Font = new Font("Segoe UI", 12F);
+            emailTb.Location = new Point(205, 173);
+            emailTb.Name = "emailTb";
+            emailTb.PlaceholderText = "Email";
+            emailTb.Size = new Size(293, 34);
+            emailTb.TabIndex = 1;
             // 
-            // textBox2
+            // pwTB
             // 
-            textBox2.Font = new Font("Segoe UI", 12F);
-            textBox2.Location = new Point(205, 230);
-            textBox2.Name = "textBox2";
-            textBox2.PlaceholderText = "Password";
-            textBox2.Size = new Size(293, 34);
-            textBox2.TabIndex = 2;
+            pwTB.Font = new Font("Segoe UI", 12F);
+            pwTB.Location = new Point(205, 230);
+            pwTB.Name = "pwTB";
+            pwTB.PasswordChar = '*';
+            pwTB.PlaceholderText = "Password";
+            pwTB.Size = new Size(293, 34);
+            pwTB.TabIndex = 2;
             // 
             // label1
             // 
@@ -70,7 +72,7 @@
             label1.ForeColor = SystemColors.ControlText;
             label1.Location = new Point(239, 24);
             label1.Name = "label1";
-            label1.Size = new Size(224, 66);
+            label1.Size = new Size(220, 62);
             label1.TabIndex = 3;
             label1.Text = "Welcome";
             // 
@@ -95,8 +97,8 @@
             ClientSize = new Size(680, 381);
             Controls.Add(label2);
             Controls.Add(label1);
-            Controls.Add(textBox2);
-            Controls.Add(textBox1);
+            Controls.Add(pwTB);
+            Controls.Add(emailTb);
             Controls.Add(button1);
             Name = "loginForm";
             Text = "Gym System";
@@ -107,8 +109,8 @@
         #endregion
 
         private Button button1;
-        private TextBox textBox1;
-        private TextBox textBox2;
+        private TextBox emailTb;
+        private TextBox pwTB;
         private Label label1;
         private Label label2;
     }

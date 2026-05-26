@@ -28,57 +28,61 @@
         /// </summary>
         private void InitializeComponent()
         {
-            button2 = new Button();
-            button3 = new Button();
-            button4 = new Button();
-            button5 = new Button();
+            searchMemberBtn = new Button();
+            suspendMemberBtn = new Button();
+            equipmentBtn = new Button();
+            logoutBtn = new Button();
             panel1 = new Panel();
             pictureBox1 = new PictureBox();
             label1 = new Label();
             label2 = new Label();
-            button1 = new Button();
+            newMemberBtn = new Button();
             panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)pictureBox1).BeginInit();
             SuspendLayout();
             // 
-            // button2
+            // searchMemberBtn
             // 
-            button2.Font = new Font("Segoe UI", 11F);
-            button2.Location = new Point(365, 212);
-            button2.Name = "button2";
-            button2.Size = new Size(159, 55);
-            button2.TabIndex = 1;
-            button2.Text = "Search Member";
-            button2.UseVisualStyleBackColor = true;
+            searchMemberBtn.Font = new Font("Segoe UI", 11F);
+            searchMemberBtn.Location = new Point(365, 212);
+            searchMemberBtn.Name = "searchMemberBtn";
+            searchMemberBtn.Size = new Size(159, 55);
+            searchMemberBtn.TabIndex = 1;
+            searchMemberBtn.Text = "Search Member";
+            searchMemberBtn.UseVisualStyleBackColor = true;
+            searchMemberBtn.Click += searchMemberBtn_Click;
             // 
-            // button3
+            // suspendMemberBtn
             // 
-            button3.Font = new Font("Segoe UI", 10F);
-            button3.Location = new Point(116, 343);
-            button3.Name = "button3";
-            button3.Size = new Size(159, 55);
-            button3.TabIndex = 2;
-            button3.Text = "Suspend Member";
-            button3.UseVisualStyleBackColor = true;
+            suspendMemberBtn.Font = new Font("Segoe UI", 10F);
+            suspendMemberBtn.Location = new Point(116, 343);
+            suspendMemberBtn.Name = "suspendMemberBtn";
+            suspendMemberBtn.Size = new Size(159, 55);
+            suspendMemberBtn.TabIndex = 2;
+            suspendMemberBtn.Text = "Suspend Member";
+            suspendMemberBtn.UseVisualStyleBackColor = true;
+            suspendMemberBtn.Click += suspendMemberBtn_Click;
             // 
-            // button4
+            // equipmentBtn
             // 
-            button4.Font = new Font("Segoe UI", 11F);
-            button4.Location = new Point(365, 343);
-            button4.Name = "button4";
-            button4.Size = new Size(159, 55);
-            button4.TabIndex = 3;
-            button4.Text = "Equipment";
-            button4.UseVisualStyleBackColor = true;
+            equipmentBtn.Font = new Font("Segoe UI", 11F);
+            equipmentBtn.Location = new Point(365, 343);
+            equipmentBtn.Name = "equipmentBtn";
+            equipmentBtn.Size = new Size(159, 55);
+            equipmentBtn.TabIndex = 3;
+            equipmentBtn.Text = "Equipment";
+            equipmentBtn.UseVisualStyleBackColor = true;
+            equipmentBtn.Click += equipmentBtn_Click;
             // 
-            // button5
+            // logoutBtn
             // 
-            button5.Location = new Point(240, 458);
-            button5.Name = "button5";
-            button5.Size = new Size(159, 55);
-            button5.TabIndex = 4;
-            button5.Text = "Log out";
-            button5.UseVisualStyleBackColor = true;
+            logoutBtn.Location = new Point(240, 458);
+            logoutBtn.Name = "logoutBtn";
+            logoutBtn.Size = new Size(159, 55);
+            logoutBtn.TabIndex = 4;
+            logoutBtn.Text = "Log out";
+            logoutBtn.UseVisualStyleBackColor = true;
+            logoutBtn.Click += logout_click;
             // 
             // panel1
             // 
@@ -123,15 +127,16 @@
             label2.TabIndex = 7;
             label2.Text = "Track yout fitness journey, manage members, and grow your gym efficiently in one place";
             // 
-            // button1
+            // newMemberBtn
             // 
-            button1.Font = new Font("Segoe UI", 11F);
-            button1.Location = new Point(116, 212);
-            button1.Name = "button1";
-            button1.Size = new Size(159, 55);
-            button1.TabIndex = 8;
-            button1.Text = "New Member";
-            button1.UseVisualStyleBackColor = true;
+            newMemberBtn.Font = new Font("Segoe UI", 11F);
+            newMemberBtn.Location = new Point(116, 212);
+            newMemberBtn.Name = "newMemberBtn";
+            newMemberBtn.Size = new Size(159, 55);
+            newMemberBtn.TabIndex = 8;
+            newMemberBtn.Text = "New Member";
+            newMemberBtn.UseVisualStyleBackColor = true;
+            newMemberBtn.Click += newMember_Click;
             // 
             // dashboard
             // 
@@ -139,14 +144,14 @@
             AutoScaleMode = AutoScaleMode.Font;
             BackgroundImageLayout = ImageLayout.Center;
             ClientSize = new Size(1201, 680);
-            Controls.Add(button1);
+            Controls.Add(newMemberBtn);
             Controls.Add(label2);
             Controls.Add(label1);
             Controls.Add(panel1);
-            Controls.Add(button5);
-            Controls.Add(button4);
-            Controls.Add(button3);
-            Controls.Add(button2);
+            Controls.Add(logoutBtn);
+            Controls.Add(equipmentBtn);
+            Controls.Add(suspendMemberBtn);
+            Controls.Add(searchMemberBtn);
             Name = "dashboard";
             Text = "Dashboard";
             panel1.ResumeLayout(false);
@@ -156,14 +161,14 @@
         }
 
         #endregion
-        private Button button2;
-        private Button button3;
-        private Button button4;
-        private Button button5;
+        private Button searchMemberBtn;
+        private Button suspendMemberBtn;
+        private Button equipmentBtn;
+        private Button logoutBtn;
         private Panel panel1;
         private PictureBox pictureBox1;
         private Label label1;
         private Label label2;
-        private Button button1;
+        private Button newMemberBtn;
     }
 }

@@ -29,19 +29,19 @@
         private void InitializeComponent()
         {
             panel1 = new Panel();
-            button4 = new Button();
-            textBox5 = new TextBox();
+            search = new Button();
+            searchBtn = new TextBox();
             dataGridView1 = new DataGridView();
             groupBox1 = new GroupBox();
+            label4 = new Label();
+            presumedTermination = new DateTimePicker();
             label3 = new Label();
-            dateTimePicker1 = new DateTimePicker();
-            button2 = new Button();
-            textBox4 = new TextBox();
-            textBox1 = new TextBox();
+            suspendDate = new DateTimePicker();
+            suspendBtn = new Button();
+            descriptionBtn = new TextBox();
+            idBtn = new TextBox();
             label2 = new Label();
             label1 = new Label();
-            label4 = new Label();
-            dateTimePicker2 = new DateTimePicker();
             panel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)dataGridView1).BeginInit();
             groupBox1.SuspendLayout();
@@ -50,29 +50,30 @@
             // panel1
             // 
             panel1.BackColor = Color.CadetBlue;
-            panel1.Controls.Add(button4);
-            panel1.Controls.Add(textBox5);
+            panel1.Controls.Add(search);
+            panel1.Controls.Add(searchBtn);
             panel1.Location = new Point(693, 405);
             panel1.Name = "panel1";
             panel1.Size = new Size(358, 85);
             panel1.TabIndex = 7;
             // 
-            // button4
+            // search
             // 
-            button4.Location = new Point(221, 21);
-            button4.Name = "button4";
-            button4.Size = new Size(94, 37);
-            button4.TabIndex = 1;
-            button4.Text = "Search";
-            button4.UseVisualStyleBackColor = true;
+            search.Location = new Point(221, 21);
+            search.Name = "search";
+            search.Size = new Size(94, 37);
+            search.TabIndex = 1;
+            search.Text = "Search";
+            search.UseVisualStyleBackColor = true;
+            search.Click += search_Click;
             // 
-            // textBox5
+            // searchBtn
             // 
-            textBox5.Location = new Point(46, 26);
-            textBox5.Name = "textBox5";
-            textBox5.PlaceholderText = "Name...";
-            textBox5.Size = new Size(169, 27);
-            textBox5.TabIndex = 2;
+            searchBtn.Location = new Point(46, 26);
+            searchBtn.Name = "searchBtn";
+            searchBtn.PlaceholderText = "Name...";
+            searchBtn.Size = new Size(169, 27);
+            searchBtn.TabIndex = 2;
             // 
             // dataGridView1
             // 
@@ -82,17 +83,18 @@
             dataGridView1.RowHeadersWidth = 51;
             dataGridView1.Size = new Size(915, 239);
             dataGridView1.TabIndex = 6;
+            dataGridView1.CellContentClick += dataGridView1_CellContentClick;
             // 
             // groupBox1
             // 
             groupBox1.BackColor = Color.CadetBlue;
             groupBox1.Controls.Add(label4);
-            groupBox1.Controls.Add(dateTimePicker2);
+            groupBox1.Controls.Add(presumedTermination);
             groupBox1.Controls.Add(label3);
-            groupBox1.Controls.Add(dateTimePicker1);
-            groupBox1.Controls.Add(button2);
-            groupBox1.Controls.Add(textBox4);
-            groupBox1.Controls.Add(textBox1);
+            groupBox1.Controls.Add(suspendDate);
+            groupBox1.Controls.Add(suspendBtn);
+            groupBox1.Controls.Add(descriptionBtn);
+            groupBox1.Controls.Add(idBtn);
             groupBox1.Controls.Add(label2);
             groupBox1.Controls.Add(label1);
             groupBox1.Font = new Font("Segoe UI", 11F);
@@ -104,6 +106,22 @@
             groupBox1.TabStop = false;
             groupBox1.Text = "Suspend Member";
             // 
+            // label4
+            // 
+            label4.AutoSize = true;
+            label4.Location = new Point(22, 312);
+            label4.Name = "label4";
+            label4.Size = new Size(201, 25);
+            label4.TabIndex = 13;
+            label4.Text = "Presumed Termination";
+            // 
+            // presumedTermination
+            // 
+            presumedTermination.Location = new Point(233, 306);
+            presumedTermination.Name = "presumedTermination";
+            presumedTermination.Size = new Size(289, 32);
+            presumedTermination.TabIndex = 12;
+            // 
             // label3
             // 
             label3.AutoSize = true;
@@ -113,39 +131,40 @@
             label3.TabIndex = 11;
             label3.Text = "Suspend Date";
             // 
-            // dateTimePicker1
+            // suspendDate
             // 
-            dateTimePicker1.Location = new Point(233, 250);
-            dateTimePicker1.Name = "dateTimePicker1";
-            dateTimePicker1.Size = new Size(289, 32);
-            dateTimePicker1.TabIndex = 10;
+            suspendDate.Location = new Point(233, 250);
+            suspendDate.Name = "suspendDate";
+            suspendDate.Size = new Size(289, 32);
+            suspendDate.TabIndex = 10;
             // 
-            // button2
+            // suspendBtn
             // 
-            button2.ForeColor = SystemColors.ControlText;
-            button2.Location = new Point(705, 125);
-            button2.Name = "button2";
-            button2.Size = new Size(94, 44);
-            button2.TabIndex = 2;
-            button2.Text = "Suspend";
-            button2.UseVisualStyleBackColor = true;
+            suspendBtn.ForeColor = SystemColors.ControlText;
+            suspendBtn.Location = new Point(705, 125);
+            suspendBtn.Name = "suspendBtn";
+            suspendBtn.Size = new Size(94, 44);
+            suspendBtn.TabIndex = 2;
+            suspendBtn.Text = "Suspend";
+            suspendBtn.UseVisualStyleBackColor = true;
+            suspendBtn.Click += suspendBtn_Click;
             // 
-            // textBox4
+            // descriptionBtn
             // 
-            textBox4.Location = new Point(233, 159);
-            textBox4.Multiline = true;
-            textBox4.Name = "textBox4";
-            textBox4.PlaceholderText = "Description...";
-            textBox4.Size = new Size(216, 64);
-            textBox4.TabIndex = 9;
+            descriptionBtn.Location = new Point(233, 159);
+            descriptionBtn.Multiline = true;
+            descriptionBtn.Name = "descriptionBtn";
+            descriptionBtn.PlaceholderText = "Description...";
+            descriptionBtn.Size = new Size(216, 64);
+            descriptionBtn.TabIndex = 9;
             // 
-            // textBox1
+            // idBtn
             // 
-            textBox1.Location = new Point(233, 99);
-            textBox1.Name = "textBox1";
-            textBox1.PlaceholderText = "Name...";
-            textBox1.Size = new Size(216, 32);
-            textBox1.TabIndex = 5;
+            idBtn.Location = new Point(233, 99);
+            idBtn.Name = "idBtn";
+            idBtn.PlaceholderText = "Id...";
+            idBtn.Size = new Size(216, 32);
+            idBtn.TabIndex = 5;
             // 
             // label2
             // 
@@ -169,22 +188,6 @@
             label1.TabIndex = 0;
             label1.Text = "Member Id";
             // 
-            // label4
-            // 
-            label4.AutoSize = true;
-            label4.Location = new Point(22, 312);
-            label4.Name = "label4";
-            label4.Size = new Size(201, 25);
-            label4.TabIndex = 13;
-            label4.Text = "Presumed Termination";
-            // 
-            // dateTimePicker2
-            // 
-            dateTimePicker2.Location = new Point(233, 306);
-            dateTimePicker2.Name = "dateTimePicker2";
-            dateTimePicker2.Size = new Size(289, 32);
-            dateTimePicker2.TabIndex = 12;
-            // 
             // suspendMember
             // 
             AutoScaleDimensions = new SizeF(8F, 20F);
@@ -195,6 +198,7 @@
             Controls.Add(groupBox1);
             Name = "suspendMember";
             Text = "suspendMember";
+            Load += suspendMember_Load;
             panel1.ResumeLayout(false);
             panel1.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)dataGridView1).EndInit();
@@ -206,18 +210,18 @@
         #endregion
 
         private Panel panel1;
-        private Button button4;
-        private TextBox textBox5;
+        private Button search;
+        private TextBox searchBtn;
         private DataGridView dataGridView1;
         private GroupBox groupBox1;
         private Label label3;
-        private DateTimePicker dateTimePicker1;
-        private Button button2;
-        private TextBox textBox4;
-        private TextBox textBox1;
+        private DateTimePicker suspendDate;
+        private Button suspendBtn;
+        private TextBox descriptionBtn;
+        private TextBox idBtn;
         private Label label2;
         private Label label1;
         private Label label4;
-        private DateTimePicker dateTimePicker2;
+        private DateTimePicker presumedTermination;
     }
 }
